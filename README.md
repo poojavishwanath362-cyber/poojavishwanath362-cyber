@@ -1,16 +1,54 @@
-## Hi there 👋
+# Hi there! 👋 I'm Vishwanath Pooja
 
-<!--
-**poojavishwanath362-cyber/poojavishwanath362-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Student | Electronics and Communication Engineering
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm an engineering student interested in technology, programming and web development. I enjoy learning new technologies and building practical projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👩‍💻 About Me
+
+- 🎓 Pursuing B.Tech in Electronics and Communication Engineering.
+- 💻 Interested in Frontend Web Development.
+- 🌱 Currently learning and improving my programming skills.
+- 🔐 Interested in cybersecurity and web technologies.
+- 🚀 Enjoy building practical projects and exploring new ideas.
+
+## 🛠️ Technical Skills
+
+- HTML5
+- CSS3
+- JavaScript
+- Responsive Web Design
+- Git and GitHub
+
+## 🚀 Featured Project
+
+### 🔐 SecureCheck – Password Strength Analyzer
+
+A responsive password strength analyzer and secure password generator built using HTML, CSS and JavaScript.
+
+**Features:**
+- Password strength analysis.
+- Password requirement checklist.
+- Random password generation.
+- Interactive security tips.
+- Dark and Light mode.
+- Responsive user interface.
+
+🔗 [View Source Code](https://github.com/poojavishwanath362-cyber/Secure-Check-Password-Strength-Analyzer)
+
+🌐 [Live Demo](https://poojavishwanath362-cyber.github.io/Secure-Check-Password-Strength-Analyzer/)
+
+## 🎯 My Goals
+
+- Improve my programming and problem-solving skills.
+- Build more practical projects.
+- Explore web development and cybersecurity.
+- Continuously learn new technologies.
+
+## 📫 Connect With Me
+
+- GitHub: [@poojavishwanath362-cyber](https://github.com/poojavishwanath362-cyber)
+
+---
+
+⭐ Thanks for visiting my GitHub profile!
